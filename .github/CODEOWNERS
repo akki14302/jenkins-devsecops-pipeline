@@ -1,0 +1,11 @@
+# CI/CD Pipeline
+/Jenkinsfile    @akki14302
+
+# Container Configuration
+/Dockerfile     @akki14302
+
+# Security Configurations
+/security/      @akki14302
+
+# Github Repository Configurations
+/.github/       @akki14302
